@@ -1,5 +1,7 @@
 The `Bionicle.ini` file contains some options used to configure how the game launches.
 
+<br>
+
 # Default `Bionicle.ini`:
 
 ```ini
