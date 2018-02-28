@@ -1,3 +1,5 @@
+The `Bionicle.ini` file contains some options used to configure how the game launches.
+
 # Default `Bionicle.ini`:
 
 ```ini
@@ -67,8 +69,6 @@ Presumably for changing the game's language. Untested.
 
 - `1`: Keyboard + Mouse
 - `2`: Keyboard + Number Pad
-
-Information provided by [2Tie](https://github.com/TheLegendOfMataNui/game-issues/issues/4#issuecomment-366645712).
 
 ### `cheat`:
 
