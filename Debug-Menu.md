@@ -5,7 +5,8 @@ The game has a debug menu which can be opened so long as [Bionicle.ini](Bionicle
 ## Keys:
 
 - <kbd>Delete</kbd>: Open the menu
-- <kbd>Page Up</kbd>/<kbd>Page Down</kbd>: Navigate the menu
+- <kbd>Page Up</kbd>: Navigate the menu up
+- <kbd>Page Down</kbd>: Navigate the menu down
 - <kbd>Home</kbd>: Select menu item
 
 
