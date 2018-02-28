@@ -1,1 +1,23 @@
 The game has a debug menu which can be opened so long as [Bionicle.ini](Bionicle.ini) has the `cheat` option set to `LEGOTester` (as it is by default).
+
+# Menu:
+
+## Keys:
+
+- <kbd>Delete</kbd>: Open the menu
+- <kbd>Page Up</kbd>/<kbd>Page Down</kbd>: Navigate the menu
+- <kbd>Home</kbd>: Select menu item
+
+
+# Free Camera:
+
+## Keys (all numberpad):
+
+- <kbd>0</kbd>: Activate free camera
+- <kbd>1</kbd>: Pan left
+- <kbd>3</kbd>: Pan right
+- <kbd>5</kbd>: Cycle though speeds
+- <kbd>8</kbd>: Move forward
+- <kbd>9</kbd>: Move backward
+- <kbd>+</kbd>: Move upward
+- <kbd>-</kbd>: Move downward
