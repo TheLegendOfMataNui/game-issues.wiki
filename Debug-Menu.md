@@ -1,0 +1,1 @@
+The game has a debug menu which can be opened so long as [Bionicle.ini](Bionicle.ini) has the `cheat` option set to `LEGOTester` (as it is by default).
