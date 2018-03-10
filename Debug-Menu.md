@@ -22,4 +22,4 @@ The game has a debug menu which can be opened so long as [Bionicle.ini](Bionicle
 - Number Pad <kbd>2</kbd>: Move backward
 - Number Pad <kbd>+</kbd>: Move upward
 - Number Pad <kbd>-</kbd>: Move downward
-- <kbd>-</kbd>: Move character to camera
+- <kbd>/</kbd>: Move character to camera
