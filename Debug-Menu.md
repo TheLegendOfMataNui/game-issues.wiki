@@ -17,8 +17,9 @@ The game has a debug menu which can be opened so long as [Bionicle.ini](Bionicle
 - <kbd>0</kbd>: Activate free camera
 - <kbd>1</kbd>: Pan left
 - <kbd>3</kbd>: Pan right
-- <kbd>5</kbd>: Cycle though speeds
+- <kbd>5</kbd>: Cycle though speeds (1, 4, & 7)
 - <kbd>8</kbd>: Move forward
-- <kbd>9</kbd>: Move backward
+- <kbd>2</kbd>: Move backward
 - <kbd>+</kbd>: Move upward
 - <kbd>-</kbd>: Move downward
+- <kbd>-</kbd>: Move character to camera
